@@ -2,9 +2,9 @@
 全网首发！！！俄罗斯恢复软件R.saver汉化版
 
 
-蓝奏云下载链接：
-https://wwant.lanzouu.com/iXHj14b91f2d
-密码:8bur
+汉化版俄罗斯恢复软件【r.saver64】
+百度网盘链接: https://pan.baidu.com/s/1zhf1EQC7TGH4Ke8WUSCCMw?pwd=6666
+夸克网盘链接：https://pan.quark.cn/s/d4caed21cc76?pwd=MkVE
 
 
 
